@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "npm",
+			"script": "build",
+			"path": "hermes-agent/ui-tui/packages/hermes-ink",
+			"group": "build",
+			"problemMatcher": [],
+			"label": "npm: build - hermes-agent/ui-tui/packages/hermes-ink",
+			"detail": "esbuild src/entry-exports.ts --bundle --platform=node --format=esm --packages=external --outdir=dist"
+		}
+	]
+}
